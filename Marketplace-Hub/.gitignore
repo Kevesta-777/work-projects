@@ -1,0 +1,10 @@
+**/node_modules/
+**/.env
+**/.env.local
+**/dist
+FEATURES_LIST.md
+# DigitalOcean CLI config (contains tokens)
+**/.config/doctl/
+# DigitalOcean API token (local use only, never commit)
+.env.do
+.do-ssh/

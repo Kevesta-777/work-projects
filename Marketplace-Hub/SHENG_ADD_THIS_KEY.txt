@@ -1,0 +1,22 @@
+﻿# SSH Key to Add to Server
+
+## Public Key (add this to ~/.ssh/authorized_keys on server):
+
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAID9mhOWGF3BWqRH/sv9Gr8ybMdwcFL8hYeDhkl5/zMfx localito-digitalocean
+
+## How to Add:
+
+1. SSH into the server (using existing access)
+2. Run these commands:
+   mkdir -p ~/.ssh
+   chmod 700 ~/.ssh
+   echo 'ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAID9mhOWGF3BWqRH/sv9Gr8ybMdwcFL8hYeDhkl5/zMfx localito-digitalocean' >> ~/.ssh/authorized_keys
+   chmod 600 ~/.ssh/authorized_keys
+
+## Or via DigitalOcean Console:
+
+Copy the public key above and add it to the server's authorized_keys file.
+
+## After adding, test connection:
+
+ssh -i "C:\Users\rayma\.ssh\localito_do_key" root@178.128.175.141
